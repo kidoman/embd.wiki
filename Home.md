@@ -1,3 +1,5 @@
 Welcome to the embd wiki!
 
-[Why Go?](why-go)
+The various important pages we have written up:
+
+* [Why Go?](why-go)
