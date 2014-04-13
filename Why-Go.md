@@ -12,7 +12,7 @@ The ability to do concurrent programming is baked right into the language. Servi
 
 ## The Itch
 
-Needless to say, the combination looked very potent, except for one major problem: the lack of a solid I/O library which we could leverage. There were a few valiant efforts [here](https://github.com/stianeikeland/go-rpio) and [there](https://bitbucket.org/gmcbay/i2c/src) (and we would then later discover [hwio](https://github.com/mrmorphic/hwio), which was a big inspiration) but nothing that really stood out. Yes, this would potentially make a one night stand into a much bigger thing, but the opportunity to create something to [fill this void](http://en.wikipedia.org/wiki/Nodejs#Overview) was very attractive.
+Needless to say, the combination looked very potent, except for one major problem: the lack of a solid hardware I/O library which we could leverage. There were a few valiant efforts [here](https://github.com/stianeikeland/go-rpio) and [there](https://bitbucket.org/gmcbay/i2c/src) (and we would then later discover [hwio](https://github.com/mrmorphic/hwio), which was a big inspiration) but nothing that really stood out. Yes, this would potentially make a one night stand into a much bigger thing, but the opportunity to create something to [fill this void](http://en.wikipedia.org/wiki/Nodejs#Overview) was very attractive.
 
 Besides that, the benefits of using Go for building this far outweighed everything else:
 
