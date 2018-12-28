@@ -24,4 +24,4 @@ Besides that, the benefits of using Go for building this far outweighed everythi
 * safe and garbage collected (+ pointers for direct memory manipulation)
 * concurrency as a language feature (allows for direct representation of the real world)
 
-We am sure we have missed a few, so do [let us know](https://github.com/kidoman/embd/issues).
+We are sure we have missed a few, so do [let us know](https://github.com/kidoman/embd/issues).
